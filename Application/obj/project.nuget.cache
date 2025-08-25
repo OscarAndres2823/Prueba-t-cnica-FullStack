@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "dgSpecHash": "s976rNdbA84=",
+  "dgSpecHash": "LSchyPTb7Mo=",
   "success": true,
-  "projectFilePath": "C:\\Users\\oscar\\fullstackproject\\Application\\Application.csproj",
+  "projectFilePath": "C:\\Users\\oscar\\prueba\\Prueba-t-cnica-FullStack\\Application\\Application.csproj",
   "expectedPackageFiles": [
     "C:\\Users\\oscar\\.nuget\\packages\\fluentvalidation\\12.0.0\\fluentvalidation.12.0.0.nupkg.sha512"
   ],

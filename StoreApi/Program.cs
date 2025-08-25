@@ -9,6 +9,11 @@ using FluentValidation;
 using Application.Validators;
 using FluentValidation.AspNetCore;
 using Microsoft.AspNetCore.Authorization;
+using Microsoft.AspNetCore.Authentication.JwtBearer;
+using Microsoft.IdentityModel.Tokens;
+using System.Text;
+using System.Security.Claims;
+using Microsoft.AspNetCore.Http;
 
 var builder = WebApplication.CreateBuilder(args);
 
@@ -17,16 +22,28 @@ var builder = WebApplication.CreateBuilder(args);
 builder.Services.AddEndpointsApiExplorer();
 builder.Services.AddSwaggerGen();
 
+// CORS para el frontend
+builder.Services.AddCors(options =>
+{
+    options.AddPolicy("AllowFrontend", policy =>
+    {
+        policy.WithOrigins("http://localhost:3000", "http://localhost:5173")
+              .AllowAnyHeader()
+              .AllowAnyMethod()
+              .AllowCredentials();
+    });
+});
+
 // JWT Authentication
 builder.Services.AddAuthentication(options =>
 {
-    options.DefaultAuthenticateScheme = "JwtBearer";
-    options.DefaultChallengeScheme = "JwtBearer";
+    options.DefaultAuthenticateScheme = JwtBearerDefaults.AuthenticationScheme;
+    options.DefaultChallengeScheme = JwtBearerDefaults.AuthenticationScheme;
 })
-    .AddJwtBearer("JwtBearer", options =>
+    .AddJwtBearer(JwtBearerDefaults.AuthenticationScheme, options =>
     {
         var jwtKey = builder.Configuration["Jwt:Key"] ?? string.Empty;
-        options.TokenValidationParameters = new Microsoft.IdentityModel.Tokens.TokenValidationParameters
+        options.TokenValidationParameters = new TokenValidationParameters
         {
             ValidateIssuer = true,
             ValidateAudience = true,
@@ -34,7 +51,20 @@ builder.Services.AddAuthentication(options =>
             ValidateIssuerSigningKey = true,
             ValidIssuer = builder.Configuration["Jwt:Issuer"],
             ValidAudience = builder.Configuration["Jwt:Audience"],
-            IssuerSigningKey = new Microsoft.IdentityModel.Tokens.SymmetricSecurityKey(System.Text.Encoding.UTF8.GetBytes(jwtKey))
+            IssuerSigningKey = new SymmetricSecurityKey(Encoding.UTF8.GetBytes(jwtKey))
+        };
+        
+        // Configurar eventos para manejar cookies
+        options.Events = new JwtBearerEvents
+        {
+            OnMessageReceived = context =>
+            {
+                if (context.Request.Cookies.ContainsKey("jwt_token"))
+                {
+                    context.Token = context.Request.Cookies["jwt_token"];
+                }
+                return Task.CompletedTask;
+            }
         };
     });
 
@@ -71,9 +101,62 @@ if (app.Environment.IsDevelopment())
     app.UseSwaggerUI();
 }
 
+app.UseCors("AllowFrontend");
 app.UseMiddleware<StoreApi.Middleware.ErrorHandlingMiddleware>();
 app.UseAuthentication();
 app.UseAuthorization();
+
+// Endpoint de login
+app.MapPost("/auth/login", async (Application.DTOs.LoginDto loginDto, Application.Services.UserService userService, Infrastructure.Auth.JwtService jwtService, HttpContext context) =>
+{
+    // Validar credenciales (en producción usar hash de contraseña)
+    var user = await userService.GetByUsernameAsync(loginDto.Username);
+    if (user == null || user.PasswordHash != loginDto.Password) // En producción comparar hashes
+    {
+        return Results.Unauthorized();
+    }
+
+    var token = jwtService.GenerateToken(user);
+    
+    // Configurar cookie HTTP-only
+    var cookieOptions = new CookieOptions
+    {
+        HttpOnly = true,
+        Secure = false, // Cambiar a true en producción con HTTPS
+        SameSite = SameSiteMode.Strict,
+        Expires = DateTime.UtcNow.AddHours(2)
+    };
+    
+    context.Response.Cookies.Append("jwt_token", token, cookieOptions);
+    
+    return Results.Ok(new { message = "Login successful", user = new { id = user.Id, username = user.Username, email = user.Email } });
+})
+.WithName("Login")
+.WithOpenApi();
+
+// Endpoint de logout
+app.MapPost("/auth/logout", (HttpContext context) =>
+{
+    context.Response.Cookies.Delete("jwt_token");
+    return Results.Ok(new { message = "Logout successful" });
+})
+.WithName("Logout")
+.WithOpenApi();
+
+// Endpoint para verificar token
+app.MapGet("/auth/verify", [Authorize] (ClaimsPrincipal user) =>
+{
+    return Results.Ok(new { 
+        message = "Token valid", 
+        user = new { 
+            username = user.Identity?.Name,
+            email = user.FindFirst(ClaimTypes.Email)?.Value,
+            userId = user.FindFirst("userid")?.Value
+        }
+    });
+})
+.WithName("VerifyToken")
+.WithOpenApi();
 
 var summaries = new[]
 {

@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "dgSpecHash": "EwqHdt3dGKc=",
+  "dgSpecHash": "P+Mgu1TZ4vU=",
   "success": true,
-  "projectFilePath": "C:\\Users\\oscar\\fullstackproject\\Infrastructure\\Infrastructure.csproj",
+  "projectFilePath": "C:\\Users\\oscar\\prueba\\Prueba-t-cnica-FullStack\\Infrastructure\\Infrastructure.csproj",
   "expectedPackageFiles": [
     "C:\\Users\\oscar\\.nuget\\packages\\dapper\\2.1.66\\dapper.2.1.66.nupkg.sha512",
     "C:\\Users\\oscar\\.nuget\\packages\\fluentvalidation\\12.0.0\\fluentvalidation.12.0.0.nupkg.sha512",

@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "C:\\Users\\oscar\\fullstackproject\\StoreApi\\StoreApi.csproj": {}
+    "C:\\Users\\oscar\\prueba\\Prueba-t-cnica-FullStack\\StoreApi\\StoreApi.csproj": {}
   },
   "projects": {
-    "C:\\Users\\oscar\\fullstackproject\\Application\\Application.csproj": {
+    "C:\\Users\\oscar\\prueba\\Prueba-t-cnica-FullStack\\Application\\Application.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\oscar\\fullstackproject\\Application\\Application.csproj",
+        "projectUniqueName": "C:\\Users\\oscar\\prueba\\Prueba-t-cnica-FullStack\\Application\\Application.csproj",
         "projectName": "Application",
-        "projectPath": "C:\\Users\\oscar\\fullstackproject\\Application\\Application.csproj",
+        "projectPath": "C:\\Users\\oscar\\prueba\\Prueba-t-cnica-FullStack\\Application\\Application.csproj",
         "packagesPath": "C:\\Users\\oscar\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\oscar\\fullstackproject\\Application\\obj\\",
+        "outputPath": "C:\\Users\\oscar\\prueba\\Prueba-t-cnica-FullStack\\Application\\obj\\",
         "projectStyle": "PackageReference",
         "configFilePaths": [
           "C:\\Users\\oscar\\AppData\\Roaming\\NuGet\\NuGet.Config"
@@ -26,8 +26,8 @@
           "net8.0": {
             "targetAlias": "net8.0",
             "projectReferences": {
-              "C:\\Users\\oscar\\fullstackproject\\Domain\\Domain.csproj": {
-                "projectPath": "C:\\Users\\oscar\\fullstackproject\\Domain\\Domain.csproj"
+              "C:\\Users\\oscar\\prueba\\Prueba-t-cnica-FullStack\\Domain\\Domain.csproj": {
+                "projectPath": "C:\\Users\\oscar\\prueba\\Prueba-t-cnica-FullStack\\Domain\\Domain.csproj"
               }
             }
           }
@@ -72,14 +72,14 @@
         }
       }
     },
-    "C:\\Users\\oscar\\fullstackproject\\Domain\\Domain.csproj": {
+    "C:\\Users\\oscar\\prueba\\Prueba-t-cnica-FullStack\\Domain\\Domain.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\oscar\\fullstackproject\\Domain\\Domain.csproj",
+        "projectUniqueName": "C:\\Users\\oscar\\prueba\\Prueba-t-cnica-FullStack\\Domain\\Domain.csproj",
         "projectName": "Domain",
-        "projectPath": "C:\\Users\\oscar\\fullstackproject\\Domain\\Domain.csproj",
+        "projectPath": "C:\\Users\\oscar\\prueba\\Prueba-t-cnica-FullStack\\Domain\\Domain.csproj",
         "packagesPath": "C:\\Users\\oscar\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\oscar\\fullstackproject\\Domain\\obj\\",
+        "outputPath": "C:\\Users\\oscar\\prueba\\Prueba-t-cnica-FullStack\\Domain\\obj\\",
         "projectStyle": "PackageReference",
         "configFilePaths": [
           "C:\\Users\\oscar\\AppData\\Roaming\\NuGet\\NuGet.Config"
@@ -130,14 +130,14 @@
         }
       }
     },
-    "C:\\Users\\oscar\\fullstackproject\\Infrastructure\\Infrastructure.csproj": {
+    "C:\\Users\\oscar\\prueba\\Prueba-t-cnica-FullStack\\Infrastructure\\Infrastructure.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\oscar\\fullstackproject\\Infrastructure\\Infrastructure.csproj",
+        "projectUniqueName": "C:\\Users\\oscar\\prueba\\Prueba-t-cnica-FullStack\\Infrastructure\\Infrastructure.csproj",
         "projectName": "Infrastructure",
-        "projectPath": "C:\\Users\\oscar\\fullstackproject\\Infrastructure\\Infrastructure.csproj",
+        "projectPath": "C:\\Users\\oscar\\prueba\\Prueba-t-cnica-FullStack\\Infrastructure\\Infrastructure.csproj",
         "packagesPath": "C:\\Users\\oscar\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\oscar\\fullstackproject\\Infrastructure\\obj\\",
+        "outputPath": "C:\\Users\\oscar\\prueba\\Prueba-t-cnica-FullStack\\Infrastructure\\obj\\",
         "projectStyle": "PackageReference",
         "configFilePaths": [
           "C:\\Users\\oscar\\AppData\\Roaming\\NuGet\\NuGet.Config"
@@ -152,11 +152,11 @@
           "net8.0": {
             "targetAlias": "net8.0",
             "projectReferences": {
-              "C:\\Users\\oscar\\fullstackproject\\Application\\Application.csproj": {
-                "projectPath": "C:\\Users\\oscar\\fullstackproject\\Application\\Application.csproj"
+              "C:\\Users\\oscar\\prueba\\Prueba-t-cnica-FullStack\\Application\\Application.csproj": {
+                "projectPath": "C:\\Users\\oscar\\prueba\\Prueba-t-cnica-FullStack\\Application\\Application.csproj"
               },
-              "C:\\Users\\oscar\\fullstackproject\\Domain\\Domain.csproj": {
-                "projectPath": "C:\\Users\\oscar\\fullstackproject\\Domain\\Domain.csproj"
+              "C:\\Users\\oscar\\prueba\\Prueba-t-cnica-FullStack\\Domain\\Domain.csproj": {
+                "projectPath": "C:\\Users\\oscar\\prueba\\Prueba-t-cnica-FullStack\\Domain\\Domain.csproj"
               }
             }
           }
@@ -217,14 +217,14 @@
         }
       }
     },
-    "C:\\Users\\oscar\\fullstackproject\\StoreApi\\StoreApi.csproj": {
+    "C:\\Users\\oscar\\prueba\\Prueba-t-cnica-FullStack\\StoreApi\\StoreApi.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\oscar\\fullstackproject\\StoreApi\\StoreApi.csproj",
+        "projectUniqueName": "C:\\Users\\oscar\\prueba\\Prueba-t-cnica-FullStack\\StoreApi\\StoreApi.csproj",
         "projectName": "StoreApi",
-        "projectPath": "C:\\Users\\oscar\\fullstackproject\\StoreApi\\StoreApi.csproj",
+        "projectPath": "C:\\Users\\oscar\\prueba\\Prueba-t-cnica-FullStack\\StoreApi\\StoreApi.csproj",
         "packagesPath": "C:\\Users\\oscar\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\oscar\\fullstackproject\\StoreApi\\obj\\",
+        "outputPath": "C:\\Users\\oscar\\prueba\\Prueba-t-cnica-FullStack\\StoreApi\\obj\\",
         "projectStyle": "PackageReference",
         "configFilePaths": [
           "C:\\Users\\oscar\\AppData\\Roaming\\NuGet\\NuGet.Config"
@@ -239,14 +239,14 @@
           "net8.0": {
             "targetAlias": "net8.0",
             "projectReferences": {
-              "C:\\Users\\oscar\\fullstackproject\\Application\\Application.csproj": {
-                "projectPath": "C:\\Users\\oscar\\fullstackproject\\Application\\Application.csproj"
+              "C:\\Users\\oscar\\prueba\\Prueba-t-cnica-FullStack\\Application\\Application.csproj": {
+                "projectPath": "C:\\Users\\oscar\\prueba\\Prueba-t-cnica-FullStack\\Application\\Application.csproj"
               },
-              "C:\\Users\\oscar\\fullstackproject\\Domain\\Domain.csproj": {
-                "projectPath": "C:\\Users\\oscar\\fullstackproject\\Domain\\Domain.csproj"
+              "C:\\Users\\oscar\\prueba\\Prueba-t-cnica-FullStack\\Domain\\Domain.csproj": {
+                "projectPath": "C:\\Users\\oscar\\prueba\\Prueba-t-cnica-FullStack\\Domain\\Domain.csproj"
               },
-              "C:\\Users\\oscar\\fullstackproject\\Infrastructure\\Infrastructure.csproj": {
-                "projectPath": "C:\\Users\\oscar\\fullstackproject\\Infrastructure\\Infrastructure.csproj"
+              "C:\\Users\\oscar\\prueba\\Prueba-t-cnica-FullStack\\Infrastructure\\Infrastructure.csproj": {
+                "projectPath": "C:\\Users\\oscar\\prueba\\Prueba-t-cnica-FullStack\\Infrastructure\\Infrastructure.csproj"
               }
             }
           }

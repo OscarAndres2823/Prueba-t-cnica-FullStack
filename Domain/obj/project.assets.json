@@ -13,11 +13,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "C:\\Users\\oscar\\fullstackproject\\Domain\\Domain.csproj",
+      "projectUniqueName": "C:\\Users\\oscar\\prueba\\Prueba-t-cnica-FullStack\\Domain\\Domain.csproj",
       "projectName": "Domain",
-      "projectPath": "C:\\Users\\oscar\\fullstackproject\\Domain\\Domain.csproj",
+      "projectPath": "C:\\Users\\oscar\\prueba\\Prueba-t-cnica-FullStack\\Domain\\Domain.csproj",
       "packagesPath": "C:\\Users\\oscar\\.nuget\\packages\\",
-      "outputPath": "C:\\Users\\oscar\\fullstackproject\\Domain\\obj\\",
+      "outputPath": "C:\\Users\\oscar\\prueba\\Prueba-t-cnica-FullStack\\Domain\\obj\\",
       "projectStyle": "PackageReference",
       "configFilePaths": [
         "C:\\Users\\oscar\\AppData\\Roaming\\NuGet\\NuGet.Config"

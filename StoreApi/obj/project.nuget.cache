@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "dgSpecHash": "pAHIpVp0XRw=",
+  "dgSpecHash": "EJzvdSNsqH8=",
   "success": true,
-  "projectFilePath": "C:\\Users\\oscar\\fullstackproject\\StoreApi\\StoreApi.csproj",
+  "projectFilePath": "C:\\Users\\oscar\\prueba\\Prueba-t-cnica-FullStack\\StoreApi\\StoreApi.csproj",
   "expectedPackageFiles": [
     "C:\\Users\\oscar\\.nuget\\packages\\automapper\\15.0.1\\automapper.15.0.1.nupkg.sha512",
     "C:\\Users\\oscar\\.nuget\\packages\\dapper\\2.1.66\\dapper.2.1.66.nupkg.sha512",
