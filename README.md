@@ -119,12 +119,12 @@ frontend/
 
 1. **Crear base de datos:**
    ```bash
-   "C:\Program Files\PostgreSQL\17\bin\psql.exe" -h localhost -U postgres -c "CREATE DATABASE storedb;"
+   -h localhost -U postgres -c "CREATE DATABASE storedb;"
    ```
 
 2. **Cargar esquema:**
    ```bash
-   "C:\Program Files\PostgreSQL\17\bin\psql.exe" -h localhost -U postgres -d storedb -f "C:\Users\oscar\prueba\Prueba-t-cnica-FullStack\storedb.sql"
+   -h localhost -U postgres -d storedb -f 
    ```
 
 3. **Configurar backend** en `StoreApi/appsettings.json` con tu contraseña de PostgreSQL
@@ -221,17 +221,6 @@ frontend/
 
 ---
 
-## 🤝 ¿Quieres contribuir?
-
-¡Me encantaría que participes! Aquí te explico cómo:
-
-1. **Haz un fork** del proyecto
-2. **Crea una rama** para tu nueva funcionalidad
-3. **Desarrolla** tu idea
-4. **Haz commit** de tus cambios
-5. **Crea un Pull Request** para que revise tu código
-
----
 
 ## 🎯 Resumen Rápido
 
