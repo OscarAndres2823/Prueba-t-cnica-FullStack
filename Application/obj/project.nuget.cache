@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "s976rNdbA84=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\oscar\\fullstackproject\\Application\\Application.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\oscar\\.nuget\\packages\\fluentvalidation\\12.0.0\\fluentvalidation.12.0.0.nupkg.sha512"
+  ],
+  "logs": []
+}
